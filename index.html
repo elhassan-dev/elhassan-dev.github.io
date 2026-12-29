@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Abdulhafeedh Hassan, full-stack web developer</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Abdulhafeedh Hassan is a full-stack web developer in Osun, Nigeria, open to jobs and freelance work. See EduTrack and other web projects.">
+<meta property="og:title" content="Abdulhafeedh Hassan, full-stack web developer">
+<meta property="og:description" content="Web projects by Abdulhafeedh Hassan, including EduTrack, a school results system. Open to jobs and freelance work.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0B6B6B">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230B6B6B'/%3E%3Ctext x='32' y='42' font-family='system-ui,sans-serif' font-size='30' font-weight='700' text-anchor='middle' fill='%23FFC9A3'%3Eah%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<a class="skip button" href="#main">Skip to content</a>
+
+<header id="top">
+    <nav class="nav wrap" aria-label="Main">
+      <a class="brand" href="#top">elhassan.dev</a>
+      <ul>
+        <li><a class="button" href="#projects">Projects</a></li>
+        <li><a class="button" href="#about">About</a></li>
+        <li><a class="button" href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+<main id="main" tabindex="-1">
+<section class="hero" aria-labelledby="headline">
+  <div class="wrap">
+    <div class="hero-text">
+      <p class="pill">Open to jobs and freelance work</p>
+      <h1 id="headline">I build web apps people can rely on.</h1>
+      <p class="sub">I'm Abdulhafeedh Hassan, a full-stack web developer and aspiring software engineer in Osun, Nigeria.</p>
+      <div class="go">
+        <a class="button primary big" href="#projects">See my projects</a>
+        <a class="button big" href="#contact">Contact me</a>
+      </div>
+    </div>
+    <figure>
+      <div class="frame"><picture><source media="(max-width: 600px)" srcset="img/edutrack-card.jpg" width="1096" height="846"><img src="img/edutrack.jpg" width="2208" height="958" alt="EduTrack showing a sample student report card with scores, totals and grades"></picture></div>
+      <figcaption class="note">EduTrack, shown with sample data</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="part" id="projects" aria-labelledby="projects-title">
+  <div class="wrap">
+    <h2 id="projects-title">Projects</h2>
+    <div class="projects">
+      <article class="card project feature">
+        <div class="info">
+          <h3>EduTrack</h3>
+          <p class="kind">School results system</p>
+          <p>Teachers enter scores, academic staff check and approve them, and students get their report cards on their phones. Many schools share one system, with each school's data kept apart. I built it with a team, as overall manager.</p>
+          <ul class="points">
+            <li>Works out totals, averages and class positions</li>
+            <li>Keeps the history when a published result is corrected</li>
+            <li>Makes report cards as PDFs</li>
+          </ul>
+          <ul class="chips" aria-label="Built with"><li>Next.js</li><li>React</li><li>NestJS</li><li>PostgreSQL</li><li>TypeScript</li></ul>
+          <a class="button primary big" href="https://edutrack-a8ly.onrender.com" rel="noopener">Visit EduTrack</a>
+        </div>
+        <div class="shot">
+          <div class="phone"><img src="img/edutrack-phone.jpg" width="780" height="1688" loading="lazy" alt="EduTrack home page on a phone"></div>
+        </div>
+      </article>
+
+      <article class="card project">
+        <img src="img/barcode.jpg" width="2400" height="1440" loading="lazy" alt="Screenshot of the Barcode Generator">
+        <div class="info">
+          <h3>Barcode Generator</h3>
+          <p>Turns text or numbers into a barcode in six formats, ready to copy, download or share.</p>
+          <ul class="chips" aria-label="Built with"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+          <div class="actions">
+            <a class="button primary" href="https://elhassan-dev.github.io/Barcode-Generator-/" rel="noopener">Try it<span class="sr">: Barcode Generator</span></a>
+            <a class="button" href="https://github.com/elhassan-dev/Barcode-Generator-" rel="noopener">Code<span class="sr"> for Barcode Generator on GitHub</span></a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card project">
+        <img src="img/calculator.jpg" width="1200" height="800" loading="lazy" alt="Screenshot of the Modern Calculator">
+        <div class="info">
+          <h3>Modern Calculator</h3>
+          <p>A calculator with light and dark modes and its own layout for bigger screens.</p>
+          <ul class="chips" aria-label="Built with"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+          <div class="actions">
+            <a class="button primary" href="https://elhassan-dev.github.io/Modern-Calculator/" rel="noopener">Try it<span class="sr">: Modern Calculator</span></a>
+            <a class="button" href="https://github.com/elhassan-dev/Modern-Calculator" rel="noopener">Code<span class="sr"> for Modern Calculator on GitHub</span></a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card project">
+        <img src="img/joke.jpg" width="1200" height="800" loading="lazy" alt="Screenshot of the Joke Generator">
+        <div class="info">
+          <h3>Joke Generator</h3>
+          <p>Fetches a new joke from JokeAPI each time you press the button.</p>
+          <ul class="chips" aria-label="Built with"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+          <div class="actions">
+            <a class="button primary" href="https://elhassan-dev.github.io/Joke-Generator/" rel="noopener">Try it<span class="sr">: Joke Generator</span></a>
+            <a class="button" href="https://github.com/elhassan-dev/Joke-Generator" rel="noopener">Code<span class="sr"> for Joke Generator on GitHub</span></a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="part" id="about" aria-labelledby="about-title">
+  <div class="wrap">
+    <h2 id="about-title">About me</h2>
+    <div class="about">
+      <div class="card story">
+        <p>I'm studying for a BSc in Computer Science at Unilorin, and I build websites and web apps from the first screen to the database. My biggest project so far is EduTrack, a results system for schools that I built with a team as overall manager.</p>
+      </div>
+      <div class="side">
+        <div class="tinted">
+          <p>I'm looking for a job, and I also take freelance work.</p>
+        </div>
+        <div class="card skills">
+          <h3>Skills</h3>
+          <ul class="chips"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Tailwind CSS</li><li>AI engineering</li></ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="night" id="contact" aria-labelledby="contact-title">
+  <div class="wrap">
+    <h2 id="contact-title">Have something you want built?</h2>
+    <p class="lead">Send me a message about a job or a project.</p>
+    <div class="go">
+      <a class="button big accent" href="mailto:hassanabdulhafeedh17@gmail.com">Email me</a>
+      <a class="button big" href="https://wa.me/2347069043774" rel="noopener">WhatsApp</a>
+    </div>
+    <ul class="details">
+      <li><a href="mailto:hassanabdulhafeedh17@gmail.com">hassanabdulhafeedh17@gmail.com</a></li>
+      <li><a href="https://wa.me/2347069043774" rel="noopener">WhatsApp only: 0706 904 3774</a></li>
+      <li><a href="https://github.com/elhassan-dev" rel="noopener">github.com/elhassan-dev</a></li>
+    </ul>
+    <button type="button" id="copy" data-email="hassanabdulhafeedh17@gmail.com" hidden>Copy email</button>
+    <p id="status" class="status" aria-live="polite"></p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Abdulhafeedh Hassan</p>
+    <a class="button" href="#top">Back to top</a>
+  </div>
+</footer>
+</body>
+</html>
